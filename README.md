@@ -1,39 +1,49 @@
-# K. Madhavee Lekhya — Portfolio
+# Lekhya Kondagunta — Personal Portfolio
 
-A React + TypeScript portfolio built with Vite. The visual system, layouts, animation patterns, responsive navigation, playground framework, skill-logo cards and engineering-note layout are adapted from the supplied reference portfolio source. The original skill SVG icon collection is included in `public/images/skills/`.
+Personal portfolio of **Lekhya Kondagunta**, an M.Tech student in **Data Science and Engineering at NIT Jalandhar**.
 
-## Run locally
+The website brings together my academic background, technical interests, skills, and engineering notes.
 
-Requirements: Node.js 22+ and npm.
+## Live Website
 
-```bash
-cd lekhya-portfolio
-npm install
-npm run dev
-```
+**[lekhya159.github.io/MyPortfolio](https://lekhya159.github.io/MyPortfolio/)**
 
-## Production build
+## About
 
-```bash
-npm run build
-npm run preview
-```
+I am pursuing an M.Tech in Data Science and Engineering at Dr. B. R. Ambedkar National Institute of Technology, Jalandhar. I completed my B.Tech in Computer Science and Engineering at Jawaharlal Nehru Technological University, Anantapur.
 
-The static production site is generated in `dist/`.
+My current interests include data science, machine learning, statistical reasoning, algorithms, and computer systems.
 
-## Deploy to GitHub Pages
+## Portfolio Sections
 
-The repository workflow builds `dist/` and publishes it to GitHub Pages. In GitHub repository settings, set Pages source to **GitHub Actions**.
+- **Home** — Introduction and current areas of focus.
+- **About** — Background and interests.
+- **Projects** — Space for verified project work and case studies.
+- **Skills** — Programming languages, data science tools, ML concepts, mathematics, algorithms, and software tools.
+- **Education** — Academic background.
+- **Engineering Notes** — Concepts and technical ideas I am studying.
 
-## Content
+## Technology
 
-- `src/staticData.ts` contains profile, education and skills data.
-- `src/App.tsx` contains the React sections and interactive components.
-- `src/style.css` contains the reference design's visual system and responsive rules.
-- `public/images/skills/` contains the reference skill icon assets.
+- React
+- TypeScript
+- Vite
+- CSS
+- Lucide React
+- GitHub Pages
 
-## Skills and accuracy
+## Repository Structure
 
-The skills list is drawn from topics, programming languages, tools and coursework discussed in the user's previous conversations. It is not a claim that every item represents professional proficiency. The owner should adjust the list as skills mature.
+- `src/staticData.ts` — Profile, education, skills, and FAQ content.
+- `src/App.tsx` — Page sections and React components.
+- `src/style.css` — Layout, styling, responsive behaviour, and animations.
+- `public/images/` — Profile image and visual assets.
+- `.github/workflows/` — Automated build and GitHub Pages deployment.
 
-Projects, experience, measurable achievements, resume and public contact details remain unpopulated until verified details are supplied. Do not attribute the original reference owner's projects, metrics, photographs or resume to this portfolio.
+## Deployment
+
+The website is published with **GitHub Pages** using a GitHub Actions workflow. Changes pushed to the `main` branch trigger the build and deployment workflow.
+
+---
+
+© Lekhya Kondagunta
