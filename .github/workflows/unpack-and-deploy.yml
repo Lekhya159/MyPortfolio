@@ -42,6 +42,9 @@ jobs:
               fi
             fi
             cp -a "$source_dir/." .
+            # The deployment workflow is already installed in the repository.
+            # Avoid copying a second workflow file, which requires extra token scope.
+            rm -f .github/workflows/deploy.yml
             rm -f "$archive"
           fi
 
