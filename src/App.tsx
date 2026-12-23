@@ -34,8 +34,6 @@ const skillIcons:Record<string,SkillIcon>={
   'VS Code':dev('vscode/vscode-original.svg'),
   'FastAPI':dev('fastapi/fastapi-original.svg'),
   'Docker':dev('docker/docker-original.svg'),
-  'LangChain':simple('langchain','1C3C3C'),
-  'LangGraph':simple('langgraph','1C3C3C'),
   'Streamlit':simple('streamlit','FF4B4B')
 };
 const skillGlyphs:Record<string,typeof Code2>={
@@ -85,7 +83,7 @@ function SkillPanel({group,items}:{group:string;items:string[]}){
  </div>;
 }
 function BalancedSkillPanels({skills}:{skills:Record<string,string[]>}){
- const entries=Object.entries(skills).filter(([g])=>g!=="Generative AI & LLM Engineering");
+ const entries=Object.entries(skills);
  const columns:[typeof entries,typeof entries]=[[],[]];
  const heights=[0,0];
  entries.forEach(entry=>{
@@ -93,10 +91,7 @@ function BalancedSkillPanels({skills}:{skills:Record<string,string[]>}){
   columns[index].push(entry);
   heights[index]+=Math.max(1,Math.ceil(entry[1].length/2))+1.15;
  });
- return <div className="skill-layout">
-  <SkillPanel group="Generative AI & LLM Engineering" items={skills["Generative AI & LLM Engineering"]||[]}/>
-  <div className="skill-columns">{columns.map((column,i)=><div className="skill-column" key={i}>{column.map(([group,items])=><SkillPanel key={group} group={group} items={items}/>)}</div>)}</div>
- </div>;
+ return <div className="skill-layout"><div className="skill-columns">{columns.map((column,i)=><div className="skill-column" key={i}>{column.map(([group,items])=><SkillPanel key={group} group={group} items={items}/>)}</div>)}</div></div>;
 }
 function SkillConstellation({skills}:{skills:Record<string,string[]>}){
  const nodes=Object.entries(skills).slice(0,7).flatMap(([group,items])=>items.slice(0,4).map(name=>({name,group}))).slice(0,18);
