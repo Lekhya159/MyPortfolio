@@ -1,6 +1,6 @@
 export const STATIC_DATA = {
   "profile": {
-    "name": "Lekhya (MadhaveeLekhya)",
+    "name": "Lekhya Kondagunta",
     "headline": "M.Tech | Data Science & Engineering",
     "location": "NIT Jalandhar, Punjab, India",
     "education": [
