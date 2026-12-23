@@ -34,6 +34,8 @@ const skillIcons:Record<string,SkillIcon>={
   'VS Code':dev('vscode/vscode-original.svg'),
   'FastAPI':dev('fastapi/fastapi-original.svg'),
   'Docker':dev('docker/docker-original.svg'),
+  'LangChain':simple('langchain','1C3C3C'),
+  'LangGraph':simple('langgraph','1C3C3C'),
   'Streamlit':simple('streamlit','FF4B4B')
 };
 const skillGlyphs:Record<string,typeof Code2>={
