@@ -26,7 +26,7 @@ export const STATIC_DATA = {
       "linkedin": "#",
       "email": ""
     },
-    "summary": "M.Tech student in Data Science and Engineering at NIT Jalandhar, with an undergraduate background in Computer Science and Engineering from JNTU Anantapur. Interested in machine learning, statistical reasoning, algorithms and computer systems."
+    "summary": "M.Tech student in Data Science and Engineering at NIT Jalandhar, with an undergraduate background in Computer Science and Engineering from JNTU Anantapur. Focused on data science, machine learning, statistical reasoning and software development."
   },
   "skills": {
     "Programming Languages": [
@@ -36,81 +36,38 @@ export const STATIC_DATA = {
       "R",
       "SQL"
     ],
-    "Data Analysis & Visualization": [
+    "Data Science & Analysis": [
       "NumPy",
       "Pandas",
       "Matplotlib",
       "Seaborn",
-      "Jupyter Notebook",
-      "Excel",
-      "CSV",
-      "JSON"
+      "Jupyter Notebook"
     ],
-    "Machine Learning & Deep Learning": [
+    "Machine Learning": [
       "Scikit-learn",
       "TensorFlow",
       "Keras",
       "PyTorch",
-      "Machine Learning",
-      "Regression",
-      "Ridge Regression",
-      "Lasso Regression",
-      "K-Nearest Neighbors",
-      "AdaBoost",
+      "Regression & Classification",
       "Neural Networks",
-      "RNN",
-      "LSTM",
       "Model Evaluation"
     ],
     "Statistics & Mathematics": [
-      "Probability and Statistics",
+      "Probability & Statistics",
       "Linear Algebra",
-      "Correlation Analysis",
-      "Descriptive Statistics",
-      "Optimization",
-      "Statistical Modelling"
+      "Statistical Modelling",
+      "Optimization"
     ],
-    "Algorithms & Data Structures": [
-      "Data Structures and Algorithms",
-      "Arrays",
-      "Linked Lists",
-      "Stacks and Queues",
-      "Trees",
-      "AVL Trees",
-      "Fibonacci Heaps",
-      "Graph Algorithms",
-      "BFS",
-      "DFS",
-      "Dijkstra's Algorithm",
-      "Prim's Algorithm",
-      "Kruskal's Algorithm",
-      "Minimum Spanning Trees",
-      "0/1 Knapsack",
-      "N-Queens",
-      "Time and Space Complexity"
-    ],
-    "Computer Systems": [
+    "Computer Science Fundamentals": [
+      "Data Structures & Algorithms",
       "Operating Systems",
       "Computer Networks",
-      "DBMS",
-      "Parallel Computing",
-      "Distributed Machine Learning",
+      "Database Management Systems"
     ],
-    "NLP & Soft Computing": [
-      "Natural Language Processing",
-      "Context-Free Grammars",
-      "CKY Parsing",
-      "Recurrent Neural Networks",
-      "Soft Computing"
-    ],
-    "Development Tools": [
+    "Developer Tools & Frameworks": [
       "Git",
       "GitHub",
       "VS Code",
-      "JupyterLab",
-      "GCC",
-      "MSYS2",
-      "Code::Blocks",
       "FastAPI",
       "Streamlit",
       "Docker"
@@ -121,6 +78,6 @@ export const STATIC_DATA = {
 
 export const FAQ_ANSWERS: Record<string, string> = {
   "What am I studying?": "I am pursuing Data Science and Engineering at National Institute of Technology, Jalandhar. I completed my B.Tech in Computer Science and Engineering at JNTU Anantapur.",
-  "Which programming languages have I used?": "My past study and project discussions include Python, C, C++, R and SQL. The portfolio distinguishes coursework and practice topics from independently completed projects.",
-  "What tools have I worked with?": "My learning and lab work includes NumPy, Pandas, Matplotlib, Seaborn, scikit-learn, TensorFlow/Keras, PyTorch, Jupyter, VS Code, GCC, Git and GitHub."
+  "Which programming languages do I use?": "My programming toolkit includes Python, C, C++, R and SQL.",
+  "What tools do I use for data science and machine learning?": "My toolkit includes NumPy, Pandas, Matplotlib, Seaborn, Jupyter, scikit-learn, TensorFlow, Keras and PyTorch."
 };
