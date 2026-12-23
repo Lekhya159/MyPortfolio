@@ -64,6 +64,13 @@ export const STATIC_DATA = {
       "Computer Networks",
       "Database Management Systems"
     ],
+    "Generative AI & LLM Engineering": [
+      "Large Language Models",
+      "Prompt Engineering",
+      "Retrieval-Augmented Generation",
+      "LangChain",
+      "LangGraph"
+    ],
     "Developer Tools & Frameworks": [
       "Git",
       "GitHub",
