@@ -93,14 +93,8 @@ export const STATIC_DATA = {
       "Operating Systems",
       "Computer Networks",
       "DBMS",
-      "Computer Architecture",
-      "VLSI Fundamentals",
-      "Verilog HDL",
-      "Digital Logic Design",
       "Parallel Computing",
       "Distributed Machine Learning",
-      "GPU Computing",
-      "CUDA"
     ],
     "NLP & Soft Computing": [
       "Natural Language Processing",
