@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#6d4cc1"/><text x="32" y="40" font-family="Arial" font-weight="700" font-size="25" text-anchor="middle" fill="#fff">KL</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Lekhya Kondagunta portfolio monogram</title>
+  <circle cx="256" cy="256" r="239" fill="#f7f4ef" stroke="#142437" stroke-width="9"/>
+  <path d="M159 151h102c-31 7-39 19-39 48v155c0 14 5 18 22 19 77 5 111-17 145-78l-10 103H151c32-8 39-21 39-50V199c0-29-8-41-31-48Z" fill="#142437"/>
+  <g fill="none" stroke="#a77b35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M164 337C181 287 216 257 255 233c34-21 58-48 76-82" stroke-width="4.5"/>
+    <path d="M228 255c-19-5-31-17-35-34 19 2 31 13 35 34Z" stroke-width="2" fill="#a77b35"/>
+    <path d="M253 238c-2-23 7-39 24-50 5 20-3 37-24 50Z" stroke-width="2" fill="#a77b35"/>
+    <path d="M273 220c13-20 31-27 52-23-11 18-28 26-52 23Z" stroke-width="2" fill="#a77b35"/>
+    <path d="M292 196c8-24 23-36 45-37-6 22-21 34-45 37Z" stroke-width="2" fill="#a77b35"/>
+  </g>
+  <path d="M177 374h158" stroke="#a77b35" stroke-width="3" stroke-linecap="round"/>
+</svg>
