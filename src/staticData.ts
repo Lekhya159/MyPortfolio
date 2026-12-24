@@ -90,8 +90,6 @@ export const STATIC_DATA = {
       "SQLite",
       "SQLAlchemy"
     ],
-    "Observability & Monitoring": [
-    ],
     "Developer Tools": [
       "Git",
       "GitHub",
