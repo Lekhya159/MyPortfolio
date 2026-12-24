@@ -77,6 +77,8 @@ export const STATIC_DATA = {
       "FastAPI",
       "gRPC",
       "Uvicorn",
+      "aiokafka",
+      "asyncpg",
       "Streamlit"
     ],
     "Distributed Systems & Messaging": [
@@ -86,7 +88,8 @@ export const STATIC_DATA = {
     "Databases & Data Access": [
       "PostgreSQL",
       "SQLite",
-      "SQLAlchemy"
+      "SQLAlchemy",
+      "Prometheus"
     ],
     "Frontend Development": [
       "React",
@@ -98,7 +101,10 @@ export const STATIC_DATA = {
       "Git",
       "GitHub",
       "VS Code",
-      "Docker"
+      "Docker",
+      "CMake",
+      "Linux",
+      "WSL2"
     ],
     "Statistics & Mathematical Foundations": [
       "Probability & Statistics",
