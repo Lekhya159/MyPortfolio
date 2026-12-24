@@ -88,7 +88,9 @@ export const STATIC_DATA = {
     "Databases & Data Access": [
       "PostgreSQL",
       "SQLite",
-      "SQLAlchemy",
+      "SQLAlchemy"
+    ],
+    "Observability & Monitoring": [
       "Prometheus"
     ],
     "Frontend Development": [
