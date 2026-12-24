@@ -91,16 +91,13 @@ export const STATIC_DATA = {
       "SQLAlchemy"
     ],
     "Observability & Monitoring": [
-      "Prometheus"
     ],
     "Developer Tools": [
       "Git",
       "GitHub",
       "VS Code",
       "Docker",
-      "CMake",
       "Linux",
-      "WSL2"
     ],
     "Statistics & Mathematical Foundations": [
       "Probability & Statistics",
