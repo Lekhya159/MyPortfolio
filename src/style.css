@@ -3166,3 +3166,42 @@ footer p,footer small{color:var(--muted)!important}.footer-links a{color:var(--t
     filter: none !important;
   }
 }
+
+
+/* Compact layout pass: reduce oversized vertical spacing across portfolio pages. */
+.main > .topbar{
+  height:76px!important;
+  min-height:76px!important;
+  padding-top:0!important;
+  padding-bottom:0!important;
+}
+.main .top-identity strong{font-size:14px;line-height:1.25}
+.main .top-identity span{margin-top:5px;font-size:11px;line-height:1.35}
+.main .page-panel{
+  min-height:0!important;
+  padding-top:38px!important;
+  padding-bottom:48px!important;
+}
+.main .page-panel .section-head{margin-bottom:22px!important}
+.main .content-section{padding-top:48px!important;padding-bottom:48px!important}
+.main .home-screen{
+  padding-top:30px!important;
+  padding-bottom:38px!important;
+}
+.main .home-hero{padding-top:8px!important;padding-bottom:26px!important;min-height:300px}
+.main .home-featured-work,.main .home-hiring-note,.main .home-tech-section{margin-top:34px!important}
+.main .portfolio-footer{
+  padding:26px clamp(22px,5vw,60px) 18px!important;
+  gap:16px!important;
+}
+.main .portfolio-footer>small{padding-top:12px!important}
+.main .skill-card,.main .project-card,.main .education-card{padding:16px!important}
+.main .experience-card{padding:17px!important}
+.main .notes-grid>article{padding:17px!important}
+@media(max-width:720px){
+  .main > .topbar{height:68px!important;min-height:68px!important}
+  .main .page-panel{padding:26px 20px 34px!important}
+  .main .home-screen{padding:24px 20px 30px!important}
+  .main .home-hero{padding:0 0 22px!important;min-height:0}
+  .main .portfolio-footer{padding:24px 20px 16px!important}
+}
