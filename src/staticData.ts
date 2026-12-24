@@ -50,41 +50,70 @@ export const STATIC_DATA = {
       "R",
       "SQL"
     ],
-    "Data Science & Analysis": [
+    "Data Science & Scientific Computing": [
       "NumPy",
       "Pandas",
       "Matplotlib",
       "Seaborn",
       "Jupyter Notebook"
     ],
-    "Machine Learning": [
+    "Machine Learning & Computer Vision": [
       "Scikit-learn",
       "TensorFlow",
       "Keras",
       "PyTorch",
-      "Regression & Classification",
-      "Neural Networks",
-      "Model Evaluation"
+      "Detectron2",
+      "InsightFace",
+      "OpenCV",
+      "FAISS",
+      "ArcFace"
     ],
-    "Statistics & Mathematics": [
+    "Model Inference & GPU Computing": [
+      "ONNX Runtime",
+      "CUDA",
+      "OpenCL"
+    ],
+    "Backend & API Development": [
+      "FastAPI",
+      "gRPC",
+      "Uvicorn",
+      "Streamlit"
+    ],
+    "Distributed Systems & Messaging": [
+      "Apache Kafka",
+      "Redis"
+    ],
+    "Databases & Data Access": [
+      "PostgreSQL",
+      "SQLite",
+      "SQLAlchemy"
+    ],
+    "Frontend Development": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS"
+    ],
+    "Developer Tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Docker"
+    ],
+    "Statistics & Mathematical Foundations": [
       "Probability & Statistics",
       "Linear Algebra",
       "Statistical Modelling",
-      "Optimization"
+      "Optimization",
+      "Regression & Classification",
+      "Neural Networks",
+      "Model Evaluation"
     ],
     "Computer Science Fundamentals": [
       "Data Structures & Algorithms",
       "Operating Systems",
       "Computer Networks",
       "Database Management Systems"
-    ],
-    "Developer Tools & Frameworks": [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "FastAPI",
-      "Streamlit",
-      "Docker"
     ]
   },
   "projects": [
