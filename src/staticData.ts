@@ -24,6 +24,7 @@ export const STATIC_DATA = {
         "role": "Research Intern — Computer Vision",
         "organisation": "Defence Research and Development Organisation (DRDO) · Hyderabad",
         "period": "14 February 2024 – 24 May 2024",
+        "repository": "https://github.com/Lekhya159/Face-Detection",
         "technologies": ["Python", "Detectron2", "OpenCV", "Faster R-CNN", "ResNet-50 FPN", "DeepFace", "VGG-Face", "PyTorch", "Streamlit"],
         "highlights": [
           "Worked on Video Analysis for Facial Recognition using Detectron2 and DeepFace.",
