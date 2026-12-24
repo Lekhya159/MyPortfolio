@@ -1,7 +1,7 @@
 export const STATIC_DATA = {
   "profile": {
     "name": "Lekhya Kondagunta",
-    "headline": "M.Tech | Data Science & Engineering",
+    "headline": "M.Tech @ NITJ",
     "location": "NIT Jalandhar, Punjab, India",
     "education": [
       {
