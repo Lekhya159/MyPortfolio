@@ -47,9 +47,9 @@ const skillIcons:Record<string,SkillIcon>={
 };
 const skillGlyphs:Record<string,typeof Code2>={
   'Detectron2':BrainCircuit,
-  'InsightFace':Eye,
+  'InsightFace':Search,
   'FAISS':Layers,
-  'ArcFace':Fingerprint,
+  'ArcFace':Brain,
   'CUDA':Cpu,
   'OpenCL':Cpu,
   'gRPC':Network,
