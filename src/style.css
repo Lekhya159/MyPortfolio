@@ -3052,3 +3052,21 @@ footer p,footer small{color:var(--muted)!important}.footer-links a{color:var(--t
 .top-identity span{display:block;color:#89859a;font:10px 'JetBrains Mono';margin-top:3px}
 
 .hero-profile-placeholder{width:100%;height:100%;min-height:260px;display:block;object-fit:cover;object-position:center 24%;background:transparent;color:transparent;font:800 72px 'Space Grotesk';border-radius:0}
+
+
+/* Professional experience — scoped layout refinement */
+.experience-page .section-head{margin-bottom:28px}
+.experience-list{display:grid;grid-template-columns:1fr;gap:18px}
+.experience-card.experience-card-clean{align-items:flex-start;gap:20px;padding:26px 28px;border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.experience-card-clean .exp-icon{width:52px;height:52px;border-radius:13px;background:rgba(139,92,246,.12);color:var(--purple);border:1px solid rgba(167,139,250,.18)}
+.experience-content{flex:1;min-width:0}
+.experience-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.experience-card.experience-card-clean h3{margin:1px 0 4px;font:700 20px 'Space Grotesk',sans-serif;color:inherit;line-height:1.35}
+.experience-organisation{margin:0 0 14px;color:var(--purple)!important;font-size:14px;font-weight:650;line-height:1.5}
+.experience-period{padding:6px 10px;border:1px solid var(--line);border-radius:7px;color:var(--muted);font:11px 'JetBrains Mono',monospace;white-space:nowrap}
+.experience-card-clean .tags{gap:8px;margin:0}
+.experience-card-clean .tags span{font-size:11px;padding:7px 10px}
+.experience-card.experience-card-clean ul{margin:17px 0 0;padding-left:19px;font-size:13px;line-height:1.8;color:var(--muted)}
+.experience-card-clean li{padding:3px 0}
+.experience-card-clean .experience-repository-link{margin-top:18px}
+@media(max-width:640px){.experience-card.experience-card-clean{gap:13px;padding:19px 16px}.experience-card-clean .exp-icon{width:42px;height:42px}.experience-card.experience-card-clean h3{font-size:17px}.experience-organisation{font-size:13px}.experience-period{white-space:normal}}
