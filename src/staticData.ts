@@ -37,8 +37,8 @@ export const STATIC_DATA = {
     "achievements": [],
     "links": {
       "github": "https://github.com/Lekhya159",
-      "linkedin": "#",
-      "email": ""
+      "linkedin": "https://www.linkedin.com/in/lekhyak/",
+      "email": "madhaveelekhyak159@gmail.com"
     },
     "summary": "M.Tech student in Data Science and Engineering at NIT Jalandhar, with an undergraduate background in Computer Science and Engineering from JNTU Anantapur. Focused on data science, machine learning, statistical reasoning and software development."
   },
