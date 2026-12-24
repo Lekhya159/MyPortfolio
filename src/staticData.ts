@@ -93,12 +93,6 @@ export const STATIC_DATA = {
     "Observability & Monitoring": [
       "Prometheus"
     ],
-    "Frontend Development": [
-      "React",
-      "TypeScript",
-      "Vite",
-      "Tailwind CSS"
-    ],
     "Developer Tools": [
       "Git",
       "GitHub",
