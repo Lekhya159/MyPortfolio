@@ -3205,3 +3205,23 @@ footer p,footer small{color:var(--muted)!important}.footer-links a{color:var(--t
   .main .home-hero{padding:0 0 22px!important;min-height:0}
   .main .portfolio-footer{padding:24px 20px 16px!important}
 }
+
+
+/* Keep short portfolio pages full-height so the footer rests at the viewport bottom. */
+.main{
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:100vh!important;
+}
+.main > .page-panel,
+.main > .home-screen{
+  flex:1 0 auto!important;
+  width:100%;
+}
+.main > .portfolio-footer{
+  flex:0 0 auto;
+  margin-top:auto!important;
+}
+@media(max-width:720px){
+  .main{min-height:100dvh!important}
+}
